@@ -10,5 +10,5 @@
 |*Umbillicate*   |The center of the cap has a small, deep and sudden depression|*Omphalina epichysium*|
 |*Infundibuliform*|The center of the cap is extremely depressed and forms a funnel shape|*Cantharellus formosus* (Golden Pacific chanterelle)|
 
-****Note that cap shapes of mushrooms can change with age***
+****Note that the shape of a mushroom cap can change with age***
 
